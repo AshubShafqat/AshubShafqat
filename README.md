@@ -143,6 +143,9 @@ class AshubShafqat:
 <br/>
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#1](https://github.com/AshubShafqat/ontolayer/pull/1) in [AshubShafqat/ontolayer](https://github.com/AshubShafqat/ontolayer)
+2. 💪 Opened PR [#1](https://github.com/AshubShafqat/ontolayer/pull/1) in [AshubShafqat/ontolayer](https://github.com/AshubShafqat/ontolayer)
+3. 🚀 Published release [OntoLayer v0.3.0 — Visual business semantic workspace](https://github.com/AshubShafqat/ontolayer/releases/tag/v0.3.0) in [AshubShafqat/ontolayer](https://github.com/AshubShafqat/ontolayer)
 <!--END_SECTION:activity-->
 
 </details>
