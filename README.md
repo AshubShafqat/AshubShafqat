@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/slider.svg" width="100%" alt="Agentic AI, Generative AI, multi-agent systems and applied AI" />
 
-*Hi, World! I'm Ashub Shafqat, pronounced **Ash-ab** *
+*Hi, World! I'm Ashub Shafqat, pronounced **Ash-ab***
 
 [Portfolio](https://ashub-portfolio.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/ashub-shafqat/) | [Email](mailto:ashubshafqat@gmail.com)
 
