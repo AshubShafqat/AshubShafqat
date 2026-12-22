@@ -1,0 +1,147 @@
+name: Profile art
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-art
+  cancel-in-progress: true
+
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Paint banner, slider, dividers, footer and constellation
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, math, os, random, urllib.request
+          random.seed(7)
+          os.makedirs("dist", exist_ok=True)
+          FONT = "font-family=\"'Segoe UI','Trebuchet MS',Helvetica,Arial,sans-serif\""
+          SERIF = "font-family=\"Georgia,'Times New Roman',serif\" font-style=\"italic\""
+          STYLE = """<defs>
+          <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#12071F"/><stop offset=".55" stop-color="#3B0D47"/><stop offset="1" stop-color="#8E1F63"/></linearGradient>
+          <linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="0" x2="1200"><stop offset="0" stop-color="#8B7CFF"/><stop offset=".5" stop-color="#FF5FA2"/><stop offset="1" stop-color="#FFC2A1"/></linearGradient>
+          <radialGradient id="glow"><stop offset="0" stop-color="#FF5FA2" stop-opacity=".55"/><stop offset="1" stop-color="#FF5FA2" stop-opacity="0"/></radialGradient>
+          </defs><style>
+          .s{animation:s 3s ease-in-out infinite}@keyframes s{50%{opacity:.15}}
+          .a{animation:a 9s ease-in-out infinite alternate}@keyframes a{to{transform:translateX(70px)}}
+          .m{stroke-dasharray:150 1500;stroke-dashoffset:150;animation:m 6s linear infinite}@keyframes m{45%,100%{stroke-dashoffset:-1500}}
+          .t{opacity:0;animation:t 18s infinite}@keyframes t{0%{opacity:0;transform:translateY(16px)}3%,14%{opacity:1;transform:translateY(0)}17%,100%{opacity:0;transform:translateY(-16px)}}
+          @media (prefers-reduced-motion:reduce){*{animation:none!important}.t:first-of-type{opacity:1}}
+          </style>"""
+
+          def save(name, h, label, body, w=1200):
+              with open(f"dist/{name}.svg", "w") as f:
+                  f.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" role="img" aria-label="{label}">{STYLE}'
+                          f'<clipPath id="c"><rect width="{w}" height="{h}" rx="28"/></clipPath><g clip-path="url(#c)">'
+                          f'<rect width="{w}" height="{h}" fill="url(#bg)"/>{body}</g></svg>')
+
+          def stars(n, h):
+              return "".join(f'<circle class="s" style="animation-delay:-{random.random()*3:.1f}s" cx="{random.randint(8,1192)}" cy="{random.randint(8,h-8)}" r="{random.choice([.8,1.2,2])}" fill="#FFF0F7"/>' for _ in range(n))
+
+          def ribbons(base, n, amp):
+              out = ""
+              for i in range(n):
+                  y = base + i * 6
+                  out += (f'<path d="M-100 {y}C150 {y-amp+i*6} 380 {y+amp-i*4} 620 {y-i}S1050 {y-amp+i*7} 1300 {y-30+i*3}" '
+                          f'fill="none" stroke="url(#ln)" stroke-width="1" opacity="{.75*(1-i/n)+.08:.2f}"/>')
+              return f'<g class="a">{out}</g>'
+
+          def meteor(x, y, delay):
+              return f'<path class="m" style="animation-delay:{delay}s" d="M{x} {y}l600 180" fill="none" stroke="url(#ln)" stroke-width="2.5" stroke-linecap="round"/>'
+
+          def rose(cx, cy, r):
+              out = ""
+              for i in range(18):
+                  out += f'<ellipse cx="{cx}" cy="{cy}" rx="{r}" ry="{r*.34:.0f}" transform="rotate({i*10} {cx} {cy})" fill="none" stroke="url(#ln)" stroke-width=".9" opacity=".55"/>'
+              spin = f'<animateTransform attributeName="transform" type="rotate" from="0 {cx} {cy}" to="360 {cx} {cy}" dur="60s" repeatCount="indefinite"/>'
+              return f'<circle cx="{cx}" cy="{cy}" r="{r*1.3:.0f}" fill="url(#glow)"/><g>{out}{spin}</g><circle class="s" cx="{cx}" cy="{cy}" r="7" fill="#FFF0F7"/>'
+
+          def text(x, y, s, size, fill, font=FONT, extra='text-anchor="middle"'):
+              return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" {font} {extra}>{s}</text>'
+
+          save("banner", 360, "Ashub Shafqat, AI Engineer",
+               stars(110, 360) + rose(955, 160, 125) + ribbons(268, 14, 70) + meteor(0, 10, 0) + meteor(380, -20, -3)
+               + text(78, 158, "Ashub Shafqat", 76, "#FFF8FD", SERIF, "")
+               + text(82, 210, "AI Engineer", 28, "#FFC2DD", FONT, 'letter-spacing="6"'))
+
+          lines = ["Agentic AI and multi-agent systems", "Generative AI and RAG", "LangGraph, LangChain and MCP",
+                   "AI for Pakistani farmers", "AI security and safe tool use", "Edge AI for medical signals"]
+          save("slider", 70, ", ".join(lines), "".join(
+              text(600, 45, s, 27, "#FFF0F7", FONT, f'class="t" style="animation-delay:{i*3}s" text-anchor="middle"') for i, s in enumerate(lines)))
+
+          save("divider", 30, "divider", stars(12, 30) + '<path d="M40 15Q320 -5 600 15T1160 15" fill="none" stroke="url(#ln)" stroke-width="1.5"/><circle class="s" cx="600" cy="15" r="5" fill="#FFF0F7"/>')
+
+          save("footer", 170, "Thanks for visiting",
+               stars(60, 170) + ribbons(105, 10, 40) + meteor(100, 0, -1)
+               + text(600, 80, "Thanks for visiting", 36, "#FFF8FD", SERIF))
+
+          # Contribution constellation: one star per day, bigger and warmer on busier days
+          def contributions():
+              token = os.environ.get("GH_TOKEN")
+              if not token:  # local preview only
+                  return [[random.choice([0, 0, 0, 1, 2, 4, 9]) for _ in range(7)] for _ in range(53)]
+              q = "query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{weeks{contributionDays{contributionCount}}}}}}"
+              req = urllib.request.Request("https://api.github.com/graphql",
+                  data=json.dumps({"query": q, "variables": {"u": os.environ["GH_USER"]}}).encode(),
+                  headers={"Authorization": f"bearer {token}"})
+              data = json.load(urllib.request.urlopen(req, timeout=30))
+              weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+              return [[d["contributionCount"] for d in w["contributionDays"]] for w in weeks]
+
+          days = contributions()
+          sky, path = "", []
+          for i, week in enumerate(days):
+              x = 40 + i * 21.5
+              lift = math.sin(i / 7) * 28
+              for j, c in enumerate(week):
+                  y = 75 + j * 24 + lift
+                  if c == 0:
+                      sky += f'<circle cx="{x:.0f}" cy="{y:.0f}" r="1.3" fill="#FFF0F7" opacity=".25"/>'
+                  else:
+                      r = min(3 + c * .8, 9)
+                      col = "#8B7CFF" if c < 3 else "#FF5FA2" if c < 6 else "#FFC2A1"
+                      sky += f'<circle class="s" style="animation-delay:-{(i+j)%30/10}s" cx="{x:.0f}" cy="{y:.0f}" r="{r:.1f}" fill="{col}"/>'
+              if week and max(week):
+                  path.append(f"{x:.0f} {75 + week.index(max(week))*24 + lift:.0f}")
+          line = f'<path d="M{"L".join(path)}" fill="none" stroke="url(#ln)" opacity=".35"/>' if len(path) > 1 else ""
+          total = sum(map(sum, days))
+          save("constellation", 300, "My GitHub contributions drawn as a constellation",
+               stars(40, 300) + line + sky + text(600, 282, f"{total} contributions in the last year, one star for each active day", 17, "#FFC2DD"))
+          PY
+
+      - name: Draw the snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#FFA6D0&color_dots=#2A1422,#5B1743,#8E1F63,#C93B80,#FF5FA2
+
+      - name: Publish artwork to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          build_dir: dist
+          target_branch: output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Update recent activity
+        uses: jamesgeorge007/github-activity-readme@v0.4.6
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          MAX_LINES: 5
