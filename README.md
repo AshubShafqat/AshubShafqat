@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/slider.svg" width="100%" alt="Agentic AI, Generative AI, multi-agent systems and applied AI" />
 
-*Hi, World! I'm Ashub Shafqat, pronounced **Ash-ab** 👋*
+*Hi, World! I'm Ashub Shafqat, pronounced **Ash-ab** *
 
 [Portfolio](https://ashub-portfolio.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/ashub-shafqat/) | [Email](mailto:ashubshafqat@gmail.com)
 
@@ -12,19 +12,19 @@
 
 Software Engineering graduate (UAF) building AI that solves real problems. Currently **AI Engineer** at Flacron Enterprises and **AI Intern** at TechCentric Systems.
 
-| 🤖 AI Engineering | 💻 Full-Stack | 🔐 AI and Security |
+| AI Engineering | Full-Stack | AI and Security |
 |:--|:--|:--|
 | Agentic AI, RAG, multi-agent orchestration, computer vision, voice AI | React, Next.js, Laravel, FastAPI, Flask, PostgreSQL, REST APIs | Defender, firewall policies, PowerShell, human-approved remediation |
 
-**✦ Highlights:** 🥉 3rd, Mozilla Track, Hack-Nation · 🏆 Top 4 nationally, HEC GenAI Hackathon · 🌾 Creator of [AgroReef](https://github.com/AshubShafqat/AgroReef-FYP) ([live demo](https://agroreef.lovable.app/))
+**Highlights:** 3rd, Mozilla Track, Hack-Nation · Top 4 nationally, HEC GenAI Hackathon · Creator of [AgroReef](https://github.com/AshubShafqat/AgroReef-FYP) ([live demo](https://agroreef.lovable.app/))
 
-**✦ Open to:** AI/ML roles, research and open-source collaboration.
+**Open to:** AI/ML roles, research and open-source collaboration.
 
 <details>
-<summary><b>🚀 Projects</b></summary>
+<summary><b>Projects</b></summary>
 <br/>
 
-### 🌾 AgroReef: agentic AI for agriculture
+### AgroReef: agentic AI for agriculture
 An advisory platform for Pakistani farmers with a seven-agent architecture (Supervisor, Vision, Weather, Market, Critic, Reasoning, Executive) running an Observe, Plan, Act, Reflect, Deliver loop. It offers Urdu and English voice, crop disease detection, weather forecasts, mandi prices and alerts.
 
 [Repository](https://github.com/AshubShafqat/AgroReef-FYP) | [Live demo](https://agroreef.lovable.app/)
@@ -44,7 +44,7 @@ An advisory platform for Pakistani farmers with a seven-agent architecture (Supe
 </details>
 
 <details>
-<summary><b>🛠️ Tech stack</b></summary>
+<summary><b>Tech stack</b></summary>
 <br/>
 
 **AI and ML**<br/>
@@ -102,7 +102,7 @@ An advisory platform for Pakistani farmers with a seven-agent architecture (Supe
 </details>
 
 <details>
-<summary><b>🏅 All achievements</b></summary>
+<summary><b>All achievements</b></summary>
 <br/>
 
 - Top 16 finalist among hundreds of global hackathon teams
@@ -114,7 +114,7 @@ An advisory platform for Pakistani farmers with a seven-agent architecture (Supe
 </details>
 
 <details>
-<summary><b>🔬 Research and interests</b></summary>
+<summary><b>Research and interests</b></summary>
 <br/>
 
 - **AgroReef:** multi-agent reasoning, multimodal interfaces, calibrated confidence and farmer-centered design.
@@ -128,7 +128,7 @@ Also open to international hackathons, graduate research and technology for soci
 </details>
 
 <details>
-<summary><b>💻 About me in code</b></summary>
+<summary><b>About me in code</b></summary>
 <br/>
 
 ```python
@@ -141,7 +141,7 @@ class AshubShafqat:
 </details>
 
 <details>
-<summary><b>⚡ Latest pull requests and issues</b></summary>
+<summary><b>Latest pull requests and issues</b></summary>
 <br/>
 
 <!--START_SECTION:activity-->
