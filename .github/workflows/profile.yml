@@ -21,7 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Paint banner, slider, dividers, footer and constellation
+      - name: Paint banner, dividers, footer and constellation
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
@@ -82,16 +82,14 @@ jobs:
           def text(x, y, s, size, fill, font=FONT, extra='text-anchor="middle"'):
               return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" {font} {extra}>{s}</text>'
 
+          lines = ["Agentic AI and multi-agent systems", "Generative AI and RAG", "LangGraph, LangChain and MCP",
+                   "AI for Pakistani farmers", "AI security and safe tool use", "Edge AI for medical signals"]
+
           save("banner", 360, "Ashub Shafqat, AI Engineer",
                stars(110, 360) + ribbons(285, 12, 55) + earth() + meteor(0, 10, 0) + meteor(380, -20, -3)
                + text(78, 158, "Ashub Shafqat", 76, "#FFF8FD", SERIF, "")
-               + text(82, 210, "AI Engineer", 28, "#FFC2DD", FONT, 'letter-spacing="6"'))
-
-          lines = ["Agentic AI and multi-agent systems", "Generative AI and RAG", "LangGraph, LangChain and MCP",
-                   "AI for Pakistani farmers", "AI security and safe tool use", "Edge AI for medical signals"]
-          sky = stars(45, 70) + "".join(f'<ellipse cx="{cx}" cy="35" rx="{r}" ry="{r*.3:.0f}" fill="none" stroke="url(#ln)" opacity=".45"/>' for cx in (90, 1110) for r in (50, 85, 120)) + meteor(0, -60, 0)
-          save("slider", 70, ", ".join(lines), sky + "".join(
-              text(600, 45, s, 27, "#FFF0F7", FONT, f'class="t" style="animation-delay:{i*3}s" text-anchor="middle"') for i, s in enumerate(lines)))
+               + text(82, 210, "AI Engineer", 28, "#FFC2DD", FONT, 'letter-spacing="6"')
+               + "".join(text(82, 258, s, 25, "#FFF0F7", FONT, f'class="t" style="animation-delay:{i*3}s"') for i, s in enumerate(lines)))
 
           save("divider", 30, "divider", stars(12, 30) + '<path d="M40 15Q320 -5 600 15T1160 15" fill="none" stroke="url(#ln)" stroke-width="1.5"/><circle class="s" cx="600" cy="15" r="5" fill="#FFF0F7"/>')
 
