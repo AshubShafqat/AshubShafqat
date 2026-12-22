@@ -10,28 +10,19 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/divider.svg" width="100%" alt="" />
-
-<h2 align="center">✦ About me ✦</h2>
-
-**I connect artificial intelligence, software engineering, research and cybersecurity to build useful products, not just prototypes.**
-
-I'm a Software Engineering graduate from the University of Agriculture Faisalabad, Pakistan, currently AI Engineer at Flacron Enterprises and AI Intern at TechCentric Systems.
+Software Engineering graduate (UAF) building AI that solves real problems. Currently **AI Engineer** at Flacron Enterprises and **AI Intern** at TechCentric Systems.
 
 | 🤖 AI Engineering | 💻 Full-Stack | 🔐 AI and Security |
 |:--|:--|:--|
 | Agentic AI, RAG, multi-agent orchestration, computer vision, voice AI | React, Next.js, Laravel, FastAPI, Flask, PostgreSQL, REST APIs | Defender, firewall policies, PowerShell, human-approved remediation |
 
-```python
-class AshubShafqat:
-    roles = ["AI Engineer", "Full-Stack Developer", "Researcher"]
-    building = ["AgroReef", "SentinelHeal AI", "VC Mind", "ResearchFlow AI"]
-    philosophy = "Build intelligent systems that create real-world impact."
-```
+**✦ Highlights:** 🥉 3rd, Mozilla Track, Hack-Nation · 🏆 Top 4 nationally, HEC GenAI Hackathon · 🌾 Creator of [AgroReef](https://github.com/AshubShafqat/AgroReef-FYP) ([live demo](https://agroreef.lovable.app/))
 
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/divider.svg" width="100%" alt="" />
+**✦ Open to:** AI/ML roles, research and open-source collaboration.
 
-<h2 align="center">✦ Flagship work ✦</h2>
+<details>
+<summary><b>🚀 Projects</b></summary>
+<br/>
 
 ### 🌾 AgroReef: agentic AI for agriculture
 An advisory platform for Pakistani farmers with a seven-agent architecture (Supervisor, Vision, Weather, Market, Critic, Reasoning, Executive) running an Observe, Plan, Act, Reflect, Deliver loop. It offers Urdu and English voice, crop disease detection, weather forecasts, mandi prices and alerts.
@@ -50,9 +41,11 @@ An advisory platform for Pakistani farmers with a seven-agent architecture (Supe
 
 [See all repositories](https://github.com/AshubShafqat?tab=repositories)
 
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/divider.svg" width="100%" alt="" />
+</details>
 
-<h2 align="center">✦ Tech arsenal ✦</h2>
+<details>
+<summary><b>🛠️ Tech stack</b></summary>
+<br/>
 
 **AI and ML**<br/>
 <img src="https://img.shields.io/badge/Python-DB2777?style=flat-square" alt="Python" />
@@ -106,58 +99,63 @@ An advisory platform for Pakistani farmers with a seven-agent architecture (Supe
 <img src="https://img.shields.io/badge/Firewall_Policies-DB2777?style=flat-square" alt="Firewall Policies" />
 <img src="https://img.shields.io/badge/Endpoint_Protection-DB2777?style=flat-square" alt="Endpoint Protection" />
 
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/divider.svg" width="100%" alt="" />
+</details>
 
-<h2 align="center">✦ Achievements ✦</h2>
+<details>
+<summary><b>🏅 All achievements</b></summary>
+<br/>
 
-- 🥉 Mozilla Track, 3rd place, Hack-Nation Global AI Hackathon
-- 🏆 Top 4 nationally, HEC Generative AI Hackathon
-- 🌍 Top 16 finalist among hundreds of global hackathon teams
-- 🧩 10/10 at Harvard CS50 Puzzle Day
-- 📖 Associate Editor, Computer Science, Synthica Journal
-- 🔬 Associate Researcher, NEXEDGE Research Lab
-- 🔐 Cybersecurity Intern, NETSOL Technologies
+- Top 16 finalist among hundreds of global hackathon teams
+- 10/10 at Harvard CS50 Puzzle Day
+- Associate Editor, Computer Science, Synthica Journal
+- Associate Researcher, NEXEDGE Research Lab
+- Cybersecurity Intern, NETSOL Technologies
 
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/divider.svg" width="100%" alt="" />
+</details>
 
-<h2 align="center">✦ Research ✦</h2>
+<details>
+<summary><b>🔬 Research and interests</b></summary>
+<br/>
 
 - **AgroReef:** multi-agent reasoning, multimodal interfaces, calibrated confidence and farmer-centered design.
 - **Edge AI for medical signals:** how model compression affects latency, noise robustness and cross-dataset generalization in ECG models.
 - **Interests:** AI safety and tool use, human-in-the-loop systems, explainable AI and GenAI evaluation.
 
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/divider.svg" width="100%" alt="" />
+Advanced agent architectures, MCP, efficient inference and cybersecurity automation.
 
-<h2 align="center">✦ Currently exploring and open to ✦</h2>
+Also open to international hackathons, graduate research and technology for social impact.
 
-Advanced agent architectures, MCP, efficient inference and cybersecurity automation. I'm open to AI/ML roles, research collaborations, open-source work, international hackathons, graduate research and technology for social impact.
+</details>
 
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/divider.svg" width="100%" alt="" />
+<details>
+<summary><b>💻 About me in code</b></summary>
+<br/>
 
-<h2 align="center">✦ Recent activity ✦</h2>
+```python
+class AshubShafqat:
+    roles = ["AI Engineer", "Full-Stack Developer", "Researcher"]
+    building = ["AgroReef", "SentinelHeal AI", "VC Mind", "ResearchFlow AI"]
+    philosophy = "Build intelligent systems that create real-world impact."
+```
+
+</details>
+
+<details>
+<summary><b>⚡ Latest pull requests and issues</b></summary>
+<br/>
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/divider.svg" width="100%" alt="" />
-
-<h2 align="center">✦ My sky of commits ✦</h2>
-
-<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/constellation.svg" width="100%" alt="My GitHub contributions drawn as a constellation" />
+</details>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AshubShafqat&bg_color=4A0E35&color=FFFFFF&line=FF5FA2&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub contribution history" />
+<img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/constellation.svg" width="100%" alt="My GitHub contributions drawn as a constellation" />
 
 <img src="https://streak-stats.demolab.com?user=AshubShafqat&hide_border=true&background=4A0E35&ring=FF5FA2&fire=FF5FA2&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5FA2&sideLabels=FFFFFF&dates=FFA6D0" alt="GitHub streak" />
 
 <img src="https://raw.githubusercontent.com/AshubShafqat/AshubShafqat/output/snake.svg" width="100%" alt="Snake eating my contribution graph" />
-
-</div>
-
-<div align="center">
-
-<i>"Building intelligent systems that create real-world impact."</i>
 
 </div>
 
