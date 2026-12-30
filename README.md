@@ -143,9 +143,9 @@ class AshubShafqat:
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/AshubShafqat/ontolayer/pull/1) in [AshubShafqat/ontolayer](https://github.com/AshubShafqat/ontolayer)
-2. 💪 Opened PR [#1](https://github.com/AshubShafqat/ontolayer/pull/1) in [AshubShafqat/ontolayer](https://github.com/AshubShafqat/ontolayer)
-3. 🚀 Published release [OntoLayer v0.3.0 — Visual business semantic workspace](https://github.com/AshubShafqat/ontolayer/releases/tag/v0.3.0) in [AshubShafqat/ontolayer](https://github.com/AshubShafqat/ontolayer)
+1. 🎉 Merged PR [#8](https://github.com/AshubShafqat/Ashub-Portfolio-/pull/8) in [AshubShafqat/Ashub-Portfolio-](https://github.com/AshubShafqat/Ashub-Portfolio-)
+2. 💪 Opened PR [#8](https://github.com/AshubShafqat/Ashub-Portfolio-/pull/8) in [AshubShafqat/Ashub-Portfolio-](https://github.com/AshubShafqat/Ashub-Portfolio-)
+3. 🎉 Merged PR [#7](https://github.com/AshubShafqat/Ashub-Portfolio-/pull/7) in [AshubShafqat/Ashub-Portfolio-](https://github.com/AshubShafqat/Ashub-Portfolio-)
 <!--END_SECTION:activity-->
 
 </details>
