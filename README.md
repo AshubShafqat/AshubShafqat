@@ -143,9 +143,9 @@ class AshubShafqat:
 <br/>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#8](https://github.com/AshubShafqat/Ashub-Portfolio-/pull/8) in [AshubShafqat/Ashub-Portfolio-](https://github.com/AshubShafqat/Ashub-Portfolio-)
-2. 💪 Opened PR [#8](https://github.com/AshubShafqat/Ashub-Portfolio-/pull/8) in [AshubShafqat/Ashub-Portfolio-](https://github.com/AshubShafqat/Ashub-Portfolio-)
-3. 🎉 Merged PR [#7](https://github.com/AshubShafqat/Ashub-Portfolio-/pull/7) in [AshubShafqat/Ashub-Portfolio-](https://github.com/AshubShafqat/Ashub-Portfolio-)
+1. 🎉 Merged PR [#1](https://github.com/techcentricsys/IdealPaperPackaging-Website/pull/1) in [techcentricsys/IdealPaperPackaging-Website](https://github.com/techcentricsys/IdealPaperPackaging-Website)
+2. 💪 Opened PR [#1](https://github.com/techcentricsys/IdealPaperPackaging-Website/pull/1) in [techcentricsys/IdealPaperPackaging-Website](https://github.com/techcentricsys/IdealPaperPackaging-Website)
+3. 🎉 Merged PR [#8](https://github.com/AshubShafqat/Ashub-Portfolio-/pull/8) in [AshubShafqat/Ashub-Portfolio-](https://github.com/AshubShafqat/Ashub-Portfolio-)
 <!--END_SECTION:activity-->
 
 </details>
